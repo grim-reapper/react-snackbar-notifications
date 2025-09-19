@@ -5,6 +5,15 @@
 
 A highly customizable React snackbar notification component library with promise support, animations, themes, and TypeScript support.
 
+## Demo
+
+Check out the live demo: [https://react-snackbar-notifications-demo-ghinbu4xl.vercel.app](https://react-snackbar-notifications-demo-ghinbu4xl.vercel.app)
+
+## Playground
+
+Try the interactive examples: [https://react-snackbar-notifications-demo-ghinbu4xl.vercel.app/examples](https://react-snackbar-notifications-demo-ghinbu4xl.vercel.app/examples)
+
+
 ## ✨ Features
 
 - 🎨 **Fully Customizable** - Colors, animations, positioning, themes
