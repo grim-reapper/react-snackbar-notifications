@@ -1,0 +1,62 @@
+{
+  "name": "react-snackbar-notifications",
+  "version": "1.0.0",
+  "description": "A customizable React snackbar notification component",
+  "main": "lib/index.js",
+  "module": "lib/index.esm.js",
+  "types": "lib/index.d.ts",
+  "files": [
+    "lib"
+  ],
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c -w",
+    "test": "jest",
+    "lint": "eslint src/**/*.{ts,tsx}",
+    "type-check": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^25.0.0",
+    "@rollup/plugin-node-resolve": "^15.0.0",
+    "@rollup/plugin-typescript": "^11.0.0",
+    "@testing-library/jest-dom": "^6.0.0",
+    "@testing-library/react": "^14.0.0",
+    "@types/jest": "^30.0.0",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "jest": "^29.0.0",
+    "prettier": "^3.0.0",
+    "rollup": "^4.0.0",
+    "ts-jest": "^29.4.3",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "react",
+    "snackbar",
+    "notifications",
+    "typescript",
+    "toast",
+    "ui",
+    "component",
+    "customizable",
+    "hooks"
+  ],
+  "author": "Imran Ali",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/grim-reapper/react-snackbar-notifications.git"
+  },
+  "homepage": "https://github.com/grim-reapper/react-snackbar-notifications#readme",
+  "bugs": {
+    "url": "https://github.com/grim-reapper/react-snackbar-notifications/issues"
+  },
+  "type": "module"
+}
